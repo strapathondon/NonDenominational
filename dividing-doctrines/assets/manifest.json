@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "pathBase": "directory containing manifest.json",
+  "categories": {
+    "PRO": {
+      "title": "Prolegomena & Theological Method",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "BIB": {
+      "title": "Bibliology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "TP": {
+      "title": "Theology Proper",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "TRI": {
+      "title": "Trinitarian Theology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "CHR": {
+      "title": "Christology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "PNE": {
+      "title": "Pneumatology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "ANT": {
+      "title": "Anthropology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "HAM": {
+      "title": "Hamartiology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "SOT": {
+      "title": "Soteriology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "ECC": {
+      "title": "Ecclesiology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "SAC": {
+      "title": "Sacramentology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "COV": {
+      "title": "Covenant & Biblical Theology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "ESCH": {
+      "title": "Eschatology",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "WCP": {
+      "title": "Worship & Christian Practice",
+      "card": null,
+      "emblem": null,
+      "status": "pending",
+      "concept": "The Worn Threshold",
+      "visualReference": true
+    },
+    "ETH": {
+      "title": "Christian Ethics",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    },
+    "SPI": {
+      "title": "Spirituality & Christian Life",
+      "card": null,
+      "emblem": null,
+      "status": "pending"
+    }
+  },
+  "brand": {
+    "logo": null,
+    "palette": "brand/palette.json",
+    "guidelines": "brand/guidelines.md"
+  },
+  "references": []
+}

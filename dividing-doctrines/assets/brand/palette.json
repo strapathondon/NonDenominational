@@ -1,0 +1,12 @@
+{
+  "name": "Contemplative Garden",
+  "status": "provisional",
+  "note": "Illustrative approximations from the prototype discussion; replace with verified brand values when available.",
+  "colors": {
+    "ivory": "#f3eddf",
+    "forest": "#415b45",
+    "terracotta": "#b66a43",
+    "burgundy": "#722f3e",
+    "ink": "#222520"
+  }
+}
