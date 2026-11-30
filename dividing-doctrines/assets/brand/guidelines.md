@@ -10,3 +10,7 @@ Working guidance for the prototype; the actual approved artwork takes precedence
 - Use only manifest-listed approved production assets. Missing art must not block navigation.
 
 No final font selection, exact palette verification, or new logo approval is implied by this file.
+
+## Prototype logo
+
+`logo.png` is the Shared Spine mark from the November 25 negative-space cross studies in Assets- DD v1. Cropped from the existing design sheet and prepared as a transparent 384 × 245 PNG with dark ink. Use alongside accessible Dividing Doctrines text, preserving aspect ratio and providing a light background for contrast. This is a provisional prototype selection, not final brand approval.

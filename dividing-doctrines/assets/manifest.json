@@ -110,7 +110,7 @@
     }
   },
   "brand": {
-    "logo": null,
+    "logo": "brand/logo.png",
     "palette": "brand/palette.json",
     "guidelines": "brand/guidelines.md"
   },
