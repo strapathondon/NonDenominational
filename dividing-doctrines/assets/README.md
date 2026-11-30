@@ -17,4 +17,4 @@ The application must resolve approved, non-null paths by exact category ID. If t
 - `references/`: selected visual and UI references, not automatically production assets.
 - Exploratory alternatives belong outside this production directory.
 
-The WCP Worn Threshold card is the designated visual reference once its actual file is available. The initial manifest deliberately contains null image paths because no image files have been uploaded in this change.
+The WCP Worn Threshold card is the designated visual reference and is registered in the manifest. Existing descriptive filenames are valid when their exact relative paths are registered. Null image paths indicate missing artwork.

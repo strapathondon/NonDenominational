@@ -10,15 +10,17 @@
     },
     "BIB": {
       "title": "Bibliology",
-      "card": null,
+      "card": "categories/BIB/Bibliology_ The Ancient Scroll.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "The Ancient Scroll"
     },
     "TP": {
       "title": "Theology Proper",
-      "card": null,
+      "card": "categories/TP/The Burning Bush_ Theology Proper.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "The Burning Bush"
     },
     "TRI": {
       "title": "Trinitarian Theology",
@@ -28,27 +30,31 @@
     },
     "CHR": {
       "title": "Christology",
-      "card": null,
+      "card": "categories/CHR/Christology_ The Resting Lamb.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "The Resting Lamb"
     },
     "PNE": {
       "title": "Pneumatology",
-      "card": null,
+      "card": "categories/PNE/Pneumatology_ The Holy Spirit Dove.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "The Holy Spirit Dove"
     },
     "ANT": {
       "title": "Anthropology",
-      "card": null,
+      "card": "categories/ANT/Anthropology_ Shared Humanity in Stone.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "Shared Humanity in Stone"
     },
     "HAM": {
       "title": "Hamartiology",
-      "card": null,
+      "card": "categories/HAM/Hamartiology_ Thorned Vine Engraving.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "Thorned Vine Engraving"
     },
     "SOT": {
       "title": "Soteriology",
@@ -58,9 +64,10 @@
     },
     "ECC": {
       "title": "Ecclesiology",
-      "card": null,
+      "card": "categories/ECC/Ecclesiology_ The Church Engraving.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "The Church Engraving"
     },
     "SAC": {
       "title": "Sacramentology",
@@ -76,15 +83,16 @@
     },
     "ESCH": {
       "title": "Eschatology",
-      "card": null,
+      "card": "categories/ESCH/Eschatology_ Ruins Beneath the Setting Sun.png",
       "emblem": null,
-      "status": "pending"
+      "status": "approved",
+      "concept": "Ruins Beneath the Setting Sun"
     },
     "WCP": {
       "title": "Worship & Christian Practice",
-      "card": null,
+      "card": "categories/WCP/Worn Threshold to Worship.png",
       "emblem": null,
-      "status": "pending",
+      "status": "approved",
       "concept": "The Worn Threshold",
       "visualReference": true
     },
